@@ -25,21 +25,24 @@ Get started: [Introduction to the IoT Gear >>](IoT-Gear)
 1. [IoT Gear](IoT-Gear)
  1. [Microprocessors](IoT-Gear#overview-of-microprocessors)
  2. Sensors
-1. [Account Setup](Account-Setup)
+2. [Account Setup](Account-Setup)
  1. Create Particle.io account
  2. Create Microsoft Azure account
  3. Create IFTTT account
  4. Create Google Developer account
-1. [Laptop Setup](Laptop-Setup)
+3. [Laptop Setup](Laptop-Setup)
  1. [Node.js](Laptop-Setup#node.js)
  2. [Particle-cli](Laptop-Setup#particle-cli)
-2. [Build a Temperature Sensor](Photon-Temperature-Sensor)
+4. [Build a Temperature Sensor](Photon-Temperature-Sensor)
 	1. [Wire up the circuit on breadboard](Photon-Temperature-Sensor#wire-up-the-circuit-on-breadboard)
 	2. [Connect Photon to the cloud](Photon-Temperature-Sensor#connect-photon-to-the-cloud)
 	3. [Write sketch and program the Photon](Photon-Temperature-Sensor#write-sketch-for-the-photon)
-3. Build a Light Sensor
-4. Build an "Internet Button"
-5. Push data of the sensors to Microsoft Azure
+5. [Build a Distance Sensor](Photon-Distance-Sensor)
+6. [Build a Servomotor Actuator](Photon-Servo-Actuator)
+7. [Control Servo with Distance Sensor](Photon-Servo-And-Distance)
+8. Build an "Internet Button"
+9. [Create IFTTT Recipies](Photon-To-IFTTT)
+10. Push data of the sensors to Microsoft Azure (Future)
   1. Setup Microsoft Azure Event Hub
   2. Push Temperature Sensor data to Event Hub
   3. Push Light Sensor data to Event Hub
