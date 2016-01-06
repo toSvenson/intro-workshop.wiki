@@ -168,7 +168,7 @@ void blinkLed() {
 - The Photon device should return to `breading cyan` status color
 
 
-## Write the controle webpage
+## Write the control webpage
 
 - Create a new text file `ServoControl.htm` on your local computer.
 - Open the file with `Notepad` or another plain text editor.
@@ -209,8 +209,8 @@ void blinkLed() {
 </html>
 ```
 
-- Replace `dev_id`
-- Replace `access_token`
+- Replace `<your_dev_id>` (build.particle.io / Devices / Click `>` next to the device to show the Device ID)
+- Replace `<your_access_token>` (build.particle.io / Settings / Access Token)
 
 
 #### Monitor the published sensor values

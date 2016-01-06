@@ -21,7 +21,7 @@ Most important Specifications:
 
 ### Particle Photon
 
-![Particle Photon v1.0.0](https://docs.particle.io/assets/images/photon_pin_markings_1400.png)
+<img src="https://docs.particle.io/assets/images/photon_pin_markings_1400.png" height="400" />
 
 ## Overview of Sensors
 
@@ -36,7 +36,3 @@ Most important Specifications:
 ### Particle Cloud
 
 ### IFTTT (If This Then That)
-
-### Microsoft Azure - Event Hub
-
-### Microsoft Azure - Websites

@@ -1,4 +1,4 @@
-# Extra Experiment: Controle Servo with Distance Sensor
+# Extra Experiment: Control Servo with Distance Sensor
 
 In this extra experiment you will connect the servo with the distance sensor over the internet. One of the 2 could be on the other side of the globe and function in exactly the same way as you are going to experience.
 
