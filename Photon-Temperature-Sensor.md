@@ -205,7 +205,7 @@ Pressure    = 1026.92 hPa
 $ particle subscribe PhotonTemp
 Subscribing to "PhotonTemp" from the firehose (all devices)
 Listening to: /v1/events/PhotonTemp
-{"name":"PhotonTemp-Workshop","data":"Temperature=24.61 °C, Pressure=1026.96 hPa","ttl":"60","published_at":"2015-12-29T19:49:40.553Z","coreid":"3c0123456789012345678901"}
+{"name":"PhotonTemp","data":"Temperature=24.61 °C, Pressure=1026.96 hPa","ttl":"60","published_at":"2015-12-29T19:49:40.553Z","coreid":"3c0123456789012345678901"}
 ```
 - Monitor the values published to the cloud (Webbrowser)
 

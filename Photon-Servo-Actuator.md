@@ -73,16 +73,16 @@ $ particle cloud claim 3c0123456789012345678901
 Claiming device 3c0123456789012345678901
 Successfully claimed device 3c0123456789012345678901
 
-$ particle cloud name 3c0123456789012345678901 PhotonSonar
+$ particle cloud name 3c0123456789012345678901 PhotonServo
 Renaming device 3c0123456789012345678901
-Successfully renamed device 3c0123456789012345678901 to: PhotonSonar
+Successfully renamed device 3c0123456789012345678901 to: PhotonServo
 ```
 
 #### Check and test the device (optional)
 Check if the device is associated to your account
 ```
 $ particle cloud list
-PhotonSonar [3c0123456789012345678901] (Photon) is online
+PhotonServo [3c0123456789012345678901] (Photon) is online
   Functions:
     int digitalread(String args)
     int digitalwrite(String args)
@@ -91,14 +91,14 @@ PhotonSonar [3c0123456789012345678901] (Photon) is online
 ```
 If you see these 4 functions above, you can already send a command to the Photon!
 ```
-$ particle call PhotonSonar digitalWrite "D7,HIGH"
+$ particle call PhotonServo digitalWrite "D7,HIGH"
 1
 ```
 Congratulations, you have completed your first IoT command!
 
 Did you notice what happend with your Photon? The blue LED is connected to `D7` (Digital port 7) and you have set it the `HIGH` making the LED light up. Now try to turn it off again.
 ```
-$ particle call PhotonSonar digitalWrite "D7,LOW"
+$ particle call PhotonServo digitalWrite "D7,LOW"
 1
 ```
 Very good! You are ready to write your first sketch.
