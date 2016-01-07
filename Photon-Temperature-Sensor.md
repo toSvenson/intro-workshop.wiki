@@ -171,7 +171,7 @@ void PublishSensorInfo(){
 
     char sensorInfo[64];
     sprintf(sensorInfo, "Temperature=%.2f °C, Pressure=%.2f hPa", sensor.readTemperature(), sensor.readPressure()/100.0);
-    Particle.publish("PhotonTemp-Workshop", sensorInfo);
+    Particle.publish("PhotonTemp", sensorInfo);
 }
 
 
@@ -193,20 +193,20 @@ void blinkLed(){
 
 #### Monitor the published sensor values
 
-Debug readings from local serial port (Photon need to be connected to USB)
+- Debug readings from local serial port (Photon need to be connected to USB)
 ```
 $ particle serial monitor
 Opening serial monitor for com port: "COM12"
 Temperature = 24.49 *C
 Pressure    = 1026.92 hPa
 ```
-Monitor the values published to the cloud (CLI)
+- Monitor the values published to the cloud (CLI)
 ```
-$ particle subscribe PhotonTemp-Workshop
-Subscribing to "PhotonTemp-Workshop" from the firehose (all devices)
-Listening to: /v1/events/PhotonTemp-Workshop
+$ particle subscribe PhotonTemp
+Subscribing to "PhotonTemp" from the firehose (all devices)
+Listening to: /v1/events/PhotonTemp
 {"name":"PhotonTemp-Workshop","data":"Temperature=24.61 °C, Pressure=1026.96 hPa","ttl":"60","published_at":"2015-12-29T19:49:40.553Z","coreid":"3c0123456789012345678901"}
 ```
-Monitor the values published to the cloud (Webbrowser)
+- Monitor the values published to the cloud (Webbrowser)
 
 Go to <a href="https://dashboard.particle.io/user/logs" target="\_blank">https://dashboard.particle.io/user/logs</a> and log in with your Particle account.
